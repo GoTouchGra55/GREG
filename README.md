@@ -44,7 +44,6 @@ Motor Driver - [SEE SCHEMATICS](<Schematics(PDF)/GREG-MTRDRV.pdf>)
 
 ![GREG SBC](Assets/GREG_ROUTES.png)
 
-## Authors
+## Author
 
 Shaurya (Electronics) - [@GoTouchGra55](https://github.com/GoTouchGra55)  
-Krish (CAD) - [@unknowngamer69](https://github.com/unknowngamer69)
