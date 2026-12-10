@@ -38,9 +38,10 @@ Motor Driver - [SEE SCHEMATICS](<Schematics(PDF)/GREG-MTRDRV.pdf>)
 ![Driver Routes](Assets/MTR_DRV_ROUTES.png)
 ![Driver](Assets/MTR_DRV.png)
 
-### SBC (incomplete)
+### SBC
 
-![GREG SBC](Assets/GREG_ROUTES.png)
+<img width="782" height="500" alt="image" src="https://github.com/user-attachments/assets/69a2da69-5130-41e0-a86e-c98f88f20f30" />
+
 
 ## Author
 
