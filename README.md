@@ -41,7 +41,7 @@ Motor Driver - [SEE SCHEMATICS](<Schematics(PDF)/GREG-MTRDRV.pdf>)
 ### SBC
 
 <img width="782" height="500" alt="image" src="https://github.com/user-attachments/assets/69a2da69-5130-41e0-a86e-c98f88f20f30" />
-
+<img width="782" height="500" alt="image" src="https://github.com/user-attachments/assets/410263b0-6710-411d-b98f-3f6232f573f7" />
 
 ## Author
 
