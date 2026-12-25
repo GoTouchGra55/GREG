@@ -91,3 +91,56 @@ https://lapse.hackclub.com/timelapse/h11k2Ic1V0Ab
 Today, I wired up some local routes in the sbc. I wanted to start with the RAM but as a beginner to custom sbc designs, shits pretty intimidating yk. So, I routed the ethernet section first. Then, I routed up some crystals and finally the SD card memory section. I wanted to keep the labels at first so I spent some time "prettyfying" the component placements, but then later changed my mind as it took too fricking long to do and imo just looked trash.
 
 https://lapse.hackclub.com/timelapse/Ca1tS8nBZieB
+
+
+-------- JOURNALING AFTER A LONG TIME (2 MONTHS LATER) --------
+
+# Day 1
+
+Today, I started off with the dual USB A connector. I forgot what my intention was but I assume it was routing and adding a 3d model of the connector. Then, I did some stuff with the usb c connector.
+https://lapse.hackclub.com/timelapse/UuRQOXaNhsXa
+
+Later, I started routing the RAM. For today, I only managed to clean up and route one of the four quadrants for the RAM chip. But I'm happy as I made sure to optimize my use of vias.
+https://lapse.hackclub.com/timelapse/yJTKEWMLXwME
+
+# Day 2
+
+Today, I routed more of the RAM. Specifically, I made a major progress by routing 2 more of the 3 remaining quadrants. Most of my time was spent on managing existing and future traces to properly use a via and make sure that the cpu can fan out its traces appropriately.
+https://lapse.hackclub.com/timelapse/f_jb308HhDkH
+
+# Day 3
+
+Today, I finally finished routing the last remaining quadrant of the RAM chip. I still had to modify some of my previous power vias because of a lack of clearance between the pads and the traces (even with .1mm). After that, routed the passive components of the memory section together. I also tried to be brave and plan out more of the components but decided to give up on that soon after.
+https://lapse.hackclub.com/timelapse/UgspaI0NxKG2
+
+# Day 4
+
+Today, I faced my fears and started by planning out each component of the board. First up, I moved over the multiplexer and just left it somewhere random but in the intended area for a bit and focused on the ethernet chip. I felt that it was in an awkward section so, I moved it a bit more sideways and redid some of the traces. After that, I planned out and routed the power management IC components together.
+
+https://lapse.hackclub.com/timelapse/zbyD-prNAOp1
+
+# Day 5
+
+Today, I firstly finalized the placements of the auxiliary section connectors and the moved over to the camera connectors. They had to be routed to a multiplexer as I intended to use 2 separate cameras but only one was supported in the CPU. Then I routed together the multiplexers and ext connectors for the ToF sensors that are intended to be used in the board.
+
+https://lapse.hackclub.com/timelapse/pnqDS397zsqb
+
+# Day 6
+
+Today, all i did was learn and implement length matching. Rather than any conventional youtube video, I learned length matching purely though brave ai B). Thats basically all I did during these lapses. I don't have much to log.
+https://lapse.hackclub.com/timelapse/LBgcnP-NshP0
+https://lapse.hackclub.com/timelapse/LBgcnP-NshP0
+
+# Day 7-11
+I routed the LCD connector and connected it to the CPU. 
+https://lapse.hackclub.com/timelapse/bSVP_NfLMnyD
+I routed external connectors to the CPU.
+https://lapse.hackclub.com/timelapse/9Ctva1Ac-RN_
+I routed the camera connectors and multiplexer to the CPU.
+https://lapse.hackclub.com/timelapse/hQ1LUZvdLCE4
+I routed the IMU and the GPIO pins to the CPU.
+https://lapse.hackclub.com/timelapse/3WuHSDutWGXw
+I had to optimize some more of the vias on the CPU because I had more traces to connect there.
+https://lapse.hackclub.com/timelapse/j1DEl_VjwjF-
+https://lapse.hackclub.com/timelapse/WJ7yWP-m364V
+THESE WERE HARD because of the lack of spaces on in between the BGA pads due to ram routes. I ALSO HAD TO OPTIMIZE A LOT OF VIAS IN BETWEEN THE MINISCULE BGA PAD SPACINGS WHICH MADE MY LIFE HELL.
