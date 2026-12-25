@@ -43,6 +43,20 @@ Motor Driver - [SEE SCHEMATICS](<Schematics(PDF)/GREG-MTRDRV.pdf>)
 <img width="782" height="500" alt="image" src="https://github.com/user-attachments/assets/69a2da69-5130-41e0-a86e-c98f88f20f30" />
 <img width="782" height="500" alt="image" src="https://github.com/user-attachments/assets/410263b0-6710-411d-b98f-3f6232f573f7" />
 
+### JLCPCB BOM
+
+| Item | Cost (USD) |
+|---|---:|
+| Motor Driver | $8.00 |
+| Driver Assembly | $89.11 |
+| GREG | $520.35 |
+| Shipping | $37.17 |
+| Discount | -$30.00 |
+| **Total** | **$624.63** |
+
+SEE [BOM](BOM.csv)
+![JLCPCB](Assets/JLC.png)
+
 ## Author
 
 Shaurya (Electronics) - [@GoTouchGra55](https://github.com/GoTouchGra55)  
